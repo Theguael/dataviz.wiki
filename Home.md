@@ -1,17 +1,25 @@
-Welcome to the dataviz wiki!
+Bienvenue sur le Wiki de DataViz !
+
+Ce Wiki est maintenu par :
+- Mickael Bettinelli
+- Miguel Solinas
+- Théo Jaunet
+
+Il reprend l'avancement de notre travail étape par étape.
 
 23/11/2017
 
-This wiki will show our work through the dataviz's project.
-
-
 <img src="https://i.imgur.com/dMIFAMV.jpg" height="450px" width="300"/>
 
-First ideas to visualize data.
+Première idée de visualisation.
+Comme vous pouvez le voir, nous voudrions faire une heatmap des USA qui montrerai comment les avions voyagent à travers le pays et s'il ont du retard ou non.
 
-As you can see, we would like to make a heatmap of the United States who shows how planes travel across the country and  if they get delay or not.
 
 7/12/2017
+
+Nos précédentes idées sont mises à l'écart. Nous pensons qu'elles ne représentent pas suffisamment bien ce que nous voulons mettre en avant.
+Par exemple la heatmap montre les trajets des avions, mais ne permet pas de visualiser les retards.
+Nous souhaiterions qu'il soit possible d'extraire des connaissances de nos visualisations. Il faudrait par exemple qu'il soit possible de voir quelles companies sont le plus sujettes aux retards ou voir s'il existe des patterns dans les retards (jours plus touchés que d'autres, ...).
 
 
 21/12/2017
@@ -20,6 +28,7 @@ Nouvelle idée de visualisation permettant de sélectionner les données de mani
 
 01/01/2018
 
+
 Mise en place d'une maquette :
 <img src="https://i.imgur.com/NzvpLrW.png" height="450px" width="500"/>
 Les données étant très proches et les une sur les autres, nous avons choisi de mettre en place une fonctionnalité de zoom ainsi qu'un rescale des cercles. Ainsi, les données sont plus facilement analysable.
@@ -27,3 +36,5 @@ De plus, il serait intéressant d'afficher une tendance globale des retards pour
 
 
 05/01/2018
+
+La maquette avance !
