@@ -46,4 +46,11 @@ Actuellement la période temporelle choisie par défaut est celle couverte par l
 
 05/01/2018
 
-La maquette avance !
+Avancement de la maquette 👍
+<img src="https://i.imgur.com/bePdBi9.png" height="450px" width="500"/>
+
+Les ranges sliders permettent de choisir des périodes de temps sur lesquelles nous voulons visualiser les données.
+Inconvénient : quelques latences lorsque les valeurs des sliders sont modifiées.
+Avantage : pratique pour choisir la temporalité.
+
+Surprise, la page du dataset annonçait des données datées de 1987 à 2008, mais la visualisation est vide sur les années précédent 2008, et impossible de trouver des dates antérieures lorsque l'on parcours le jeu de donénes à la main.
