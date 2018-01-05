@@ -53,4 +53,6 @@ Les ranges sliders permettent de choisir des périodes de temps sur lesquelles n
 Inconvénient : quelques latences lorsque les valeurs des sliders sont modifiées.
 Avantage : pratique pour choisir la temporalité.
 
-Surprise, la page du dataset annonçait des données datées de 1987 à 2008, mais la visualisation est vide sur les années précédent 2008, et impossible de trouver des dates antérieures lorsque l'on parcours le jeu de donénes à la main.
+Surprise, la page du dataset annonçait des données datées de 1987 à 2008, mais la visualisation est vide sur les années précédant 2008, et impossible de trouver des dates antérieures lorsque l'on parcours le jeu de données à la main.
+
+Concernant la visualisation, nous pouvons maintenant comparer les companies sur leurs performances à arriver à l'heure, mais pas sur les raisons de leurs retards. Un moyen de voir pourquoi elles sont en retard serait intéressant. Nous avons pensé à un Pie Chart visible lors d'un mouse-on sur le cercle d'une companie qui montrerait en moyenne les raisons des retards.
