@@ -47,7 +47,7 @@ Actuellement la période temporelle choisie par défaut est celle couverte par l
 05/01/2018
 
 Avancement de la maquette 👍
-<img src="https://i.imgur.com/bePdBi9.png" height="400px" width="1000"/>
+<img src="https://i.imgur.com/bePdBi9.png" height="320px" width="1000"/>
 
 Les ranges sliders permettent de choisir des périodes de temps sur lesquelles nous voulons visualiser les données.
 Inconvénient : quelques latences lorsque les valeurs des sliders sont modifiées.
