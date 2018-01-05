@@ -31,6 +31,12 @@ Nouvelle idée de visualisation permettant de sélectionner les données de mani
 
 Mise en place d'une maquette :
 <img src="https://i.imgur.com/NzvpLrW.png" height="450px" width="500"/>
+X = temps de vol moyen
+Y = distance de vol moyen
+Cercle = companie
+(largeur du cercle = retard moyen / vol de la companie)
+
+Un effet de hover est appliqué sur les cercles afin de voir plus en détail les données.
 
 Les données étant très proches et les une sur les autres, nous avons choisi de mettre en place une fonctionnalité de zoom ainsi qu'un rescale des cercles. Ainsi, les données sont plus facilement analysable.
 De plus, il serait intéressant d'afficher une tendance globale des retards pour chaque companies afin de voir si la période de temps choisie est suffisante ou si elle est trop courte pour en extraire des connaissances.
