@@ -30,7 +30,7 @@ Nouvelle idée de visualisation permettant de sélectionner les données de mani
 
 
 Mise en place d'une maquette :
-<img src="https://i.imgur.com/NzvpLrW.png" height="450px" width="500"/>
+<img src="https://i.imgur.com/NzvpLrW.png" height="450px" width="600"/>
 
 X = temps de vol moyen, 
 Y = distance de vol moyen, 
@@ -47,7 +47,7 @@ Actuellement la période temporelle choisie par défaut est celle couverte par l
 05/01/2018
 
 Avancement de la maquette 👍
-<img src="https://i.imgur.com/bePdBi9.png" height="450px" width="500"/>
+<img src="https://i.imgur.com/bePdBi9.png" height="450px" width="800"/>
 
 Les ranges sliders permettent de choisir des périodes de temps sur lesquelles nous voulons visualiser les données.
 Inconvénient : quelques latences lorsque les valeurs des sliders sont modifiées.
