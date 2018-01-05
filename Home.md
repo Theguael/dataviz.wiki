@@ -31,6 +31,7 @@ Nouvelle idée de visualisation permettant de sélectionner les données de mani
 
 Mise en place d'une maquette :
 <img src="https://i.imgur.com/NzvpLrW.png" height="450px" width="500"/>
+
 X = temps de vol moyen
 Y = distance de vol moyen
 Cercle = companie
