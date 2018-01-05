@@ -31,8 +31,10 @@ Nouvelle idée de visualisation permettant de sélectionner les données de mani
 
 Mise en place d'une maquette :
 <img src="https://i.imgur.com/NzvpLrW.png" height="450px" width="500"/>
+
 Les données étant très proches et les une sur les autres, nous avons choisi de mettre en place une fonctionnalité de zoom ainsi qu'un rescale des cercles. Ainsi, les données sont plus facilement analysable.
 De plus, il serait intéressant d'afficher une tendance globale des retards pour chaque companies afin de voir si la période de temps choisie est suffisante ou si elle est trop courte pour en extraire des connaissances.
+Actuellement la période temporelle choisie par défaut est celle couverte par le dataset (année 2008). Il serait intéressant que l'utilisateur de la visualisation puisse lui même choisir la période temporelle à visualiser à l'aide d'un slider.
 
 
 05/01/2018
