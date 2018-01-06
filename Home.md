@@ -56,3 +56,11 @@ Avantage : pratique pour choisir la temporalité.
 Surprise, la page du dataset annonçait des données datées de 1987 à 2008, mais la visualisation est vide sur les années précédant 2008, et impossible de trouver des dates antérieures lorsque l'on parcours le jeu de données à la main.
 
 Concernant la visualisation, nous pouvons maintenant comparer les companies sur leurs performances à arriver à l'heure, mais pas sur les raisons de leurs retards. Un moyen de voir pourquoi elles sont en retard serait intéressant. Nous avons pensé à un Pie Chart visible lors d'un mouse-on sur le cercle d'une companie qui montrerait en moyenne les raisons des retards.
+
+06/01/2018
+
+Après de nombreux debugs du bubble chart nous cherchons à implémenter de nouveaux graphiques permettant la visualisation de nouvelles données. Nous avons pensé à deux nouvelles visualisations qui réutiliseraient les interals de temps selectionnés avec le bubble chart. Ces graphiques sont donc dépendants et complémentaires. Le premier est un line chart montrant l'évolution des retards pour une companie selectionnée sur le bubble. Le bubble permet de comparer les retards entre les companies, mais ne permet pas de voir si la companie est simplement dans de mauvais jours sur la période selectionnée. Le line chart permettrait donc d'avoir un aperçu un peu plus large afin de déterminer si la valeur du bubble chart est significative ou non.
+Le second graphique est un pie chart montrant les raisons moyennes des retards (comme expliqué le 05/01/2018). Contrairement à ce que nous disions le 05, nous ne pouvons pas dessiner ces charts sur le bubble sur un mouse-on car nous aurions une surcharge d'information et els charts seraient difficilement lisibles. Nous pensons donc les dessiner à coté du bubble chart lorsque l'utilisateur cliquera sur un cercle du bubble chart.
+
+<img src="https://files.slack.com/files-pri/T739GNFHC-F8Q007PAT/image.png" height="320px" width="1000"/>
+
