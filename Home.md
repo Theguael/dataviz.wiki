@@ -64,3 +64,21 @@ Le second graphique est un pie chart montrant les raisons moyennes des retards (
 
 <img src="https://i.imgur.com/MFvQsBX.png" height="320px" width="650"/>
 
+07/01/2018
+
+Ajout des animations sur le bubble chart. Des animations basiques ont été ajoutées su rle pie chart, mais il figure encore quelques bugs.
+
+09/01/2018
+
+Réunion d'équipe.
+Une liste de TODO (voir ci-dessous) est faites et partagée aux membres de l'équipe.
+TODO:
+- Fix Tooltip
+- Fix Pie Chart animation
+- Line Chart pour afficher tendance avec le bubble chart
+- Plus distinguer la taille des disques sur le Bubble Chart
+- Voir pour opti le dataset
+- Merge de code
+- Continuer le cahier d'avancement
+- Avancer le rapport final
+- Chercher et poster un template pour le site
