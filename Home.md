@@ -17,6 +17,7 @@ Comme vous pouvez le voir, nous voudrions faire une heatmap des USA qui montrera
 
 
 7/12/2017
+------
 
 Nos précédentes idées sont mises à l'écart. Nous pensons qu'elles ne représentent pas suffisamment bien ce que nous voulons mettre en avant.
 Par exemple la heatmap montre les trajets des avions, mais ne permet pas de visualiser les retards.
@@ -24,11 +25,12 @@ Nous souhaiterions qu'il soit possible d'extraire des connaissances de nos visua
 
 
 21/12/2017
+------
 
 Nouvelle idée de visualisation permettant de sélectionner les données de manière temporelle et de visualiser le retard moyen des companies aériennes en fonction des heures de vol et de la distance parcourue durant un interval de temps.
 
 01/01/2018
-
+------
 
 Mise en place d'une maquette :
 <img src="https://i.imgur.com/NzvpLrW.png" height="450px" width="600"/>
@@ -45,7 +47,8 @@ De plus, il serait intéressant d'afficher une tendance globale des retards pour
 Actuellement la période temporelle choisie par défaut est celle couverte par le dataset (année 2008). Il serait intéressant que l'utilisateur de la visualisation puisse lui même choisir la période temporelle à visualiser à l'aide d'un slider.
 
 02/01/2018	
-	
+------
+
 Soucieux d'en apprendre plus sur les données, nous avons mis en places quelques visualisations basique afin d'en observer des tendances. La première visualisation fut un bar chart montrant la moyenne totale des retard pour toutes compagnies aérienne. La seconde visualisation que nous avons mis en place est un line chart montrant la moyenne des retards par jours.		
 Grâce a cette visualisation, nous avons pus observer que les jours n'était pas liés entre eux et qu'il y avait parfois de grandes différences entre les jours		
 <img src="https://i.imgur.com/NxVjQKU.png"/>		
@@ -59,6 +62,8 @@ Nous avons donc fait un plot qui représente la distribution.
 On peut notamment observer que certains jours on plus de retards que d'autres et que certains jour on en moyenne plus de vol.
 
 04/01/2018
+------
+
 Fast Multidimensional Filtering for Coordinated Views
 Nous avons pris l'exemple  https://alexmacy.github.io/crossfilter/ qui utilise une bibliothèque de JavaScrpit appelé crossfilter pour faire une exploration de notre basse de donnes.  
 Nous avons faire une adaptation et une extension du projet original plus adapté a notre jeu de donnés.
@@ -74,6 +79,7 @@ Grace a la fonction brush c'est possible de sélectionner les donnes spécifique
 
 
 05/01/2018
+------
 
 Avancement de la maquette 👍
 <img src="https://i.imgur.com/bePdBi9.png" height="320px" width="1000"/>
@@ -87,6 +93,7 @@ Surprise, la page du dataset annonçait des données datées de 1987 à 2008, ma
 Concernant la visualisation, nous pouvons maintenant comparer les companies sur leurs performances à arriver à l'heure, mais pas sur les raisons de leurs retards. Un moyen de voir pourquoi elles sont en retard serait intéressant. Nous avons pensé à un Pie Chart visible lors d'un mouse-on sur le cercle d'une companie qui montrerait en moyenne les raisons des retards.
 
 06/01/2018
+------
 
 Après de nombreux debugs et optimisations du bubble chart nous cherchons à implémenter de nouveaux graphiques permettant la visualisation de nouvelles données. Nous avons pensé à deux nouvelles visualisations qui réutiliseraient les interals de temps selectionnés avec le bubble chart. Ces graphiques sont donc dépendants et complémentaires. Le premier est un line chart montrant l'évolution des retards pour une companie selectionnée sur le bubble. Le bubble permet de comparer les retards entre les companies, mais ne permet pas de voir si la companie est simplement dans de mauvais jours sur la période selectionnée. Le line chart permettrait donc d'avoir un aperçu un peu plus large afin de déterminer si la valeur du bubble chart est significative ou non.
 Le second graphique est un pie chart montrant les raisons moyennes des retards (comme expliqué le 05/01/2018). Contrairement à ce que nous disions le 05, nous ne pouvons pas dessiner ces charts sur le bubble sur un mouse-on car nous aurions une surcharge d'information et els charts seraient difficilement lisibles. Nous pensons donc les dessiner à coté du bubble chart lorsque l'utilisateur cliquera sur un cercle du bubble chart.
@@ -94,13 +101,14 @@ Le second graphique est un pie chart montrant les raisons moyennes des retards (
 <img src="https://i.imgur.com/MFvQsBX.png" height="320px" width="650"/>
 
 07/01/2018
+------
 
 Ajout des animations sur le bubble chart. Des animations basiques ont été ajoutées su rle pie chart, mais il figure encore quelques bugs.
 
 Notre jeu de données étant très lourd (200+Mo), nous avons décidé l'alléger afin d'améliorer les performances de nos charts. Puisque les données sont triées dans le CSV, le but est de ne pas perdre de données sur un temps trop important. Ainsi nous ne pourrons pas simplement supprimer une moitié du dataset, mais nous devrons de manière uniforme dans tout le document.
 
 09/01/2018
-
+------
 
 Comment afficher correctement les cerles du Bubble chart de manière à ce que l'on voit rapidement quelles companies ont le plus de retard et la différences de retard entre elles sans avoir besoin de passer la souris dessus pour voir les valeurs. Jusqu'à présent les cerces avaient un rayon équivalent au retard moyen de la companie qu'ils représentaient. Mais le problème est qu'il est difficile de quantifier la différence entre deux cercles car l'aire d'un cercle n'est pas linérairement proportionnelle à son rayon. Un cercle de rayon R n'aura pas une aire deux fois plus petite qu'un cercle de rayon 2R.
 
@@ -112,7 +120,7 @@ Nous avons plusieurs piste de solution. L'une d'entre elles est de borner la tai
 
 
 
-Réunion d'équipe.
+Dernière réunion d'équipe.
 Une liste de TODO (voir ci-dessous) est faites et partagée aux membres de l'équipe.
 TODO:
 - Fix Tooltip
