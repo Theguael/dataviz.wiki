@@ -8,6 +8,7 @@ Ce Wiki est maintenu par :
 Il reprend l'avancement de notre travail étape par étape.
 
 23/11/2017
+------
 
 <img src="https://i.imgur.com/dMIFAMV.jpg" height="450px" width="300"/>
 
