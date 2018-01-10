@@ -47,7 +47,7 @@ Actuellement la période temporelle choisie par défaut est celle couverte par l
 Fast Multidimensional Filtering for Coordinated Views
 Nous avons pris l'exemple  https://alexmacy.github.io/crossfilter/ qui utilise une bibliothèque de JavaScrpit appelé crossfilter pour faire une exploration de notre basse de donnes.  
 Nous avons faire une adaptation et une extension du projet original plus adapté a notre jeu de donnés.
-https://github.com/Theguael/dataviz/blob/Migue/Morning.png
+![](https://github.com/Theguael/dataviz/blob/Migue/Morning.png)
 
 
 05/01/2018
