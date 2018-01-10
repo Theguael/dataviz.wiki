@@ -43,7 +43,8 @@ Les données étant très proches et les une sur les autres, nous avons choisi d
 De plus, il serait intéressant d'afficher une tendance globale des retards pour chaque companies afin de voir si la période de temps choisie est suffisante ou si elle est trop courte pour en extraire des connaissances.
 Actuellement la période temporelle choisie par défaut est celle couverte par le dataset (année 2008). Il serait intéressant que l'utilisateur de la visualisation puisse lui même choisir la période temporelle à visualiser à l'aide d'un slider.
 
-02/01/2018		
+02/01/2018	
+	
 Soucieux d'en apprendre plus sur les données, nous avons mis en places quelques visualisations basique afin d'en observer des tendances. La première visualisation fut un bar chart montrant la moyenne totale des retard pour toutes compagnies aérienne. La seconde visualisation que nous avons mis en place est un line chart montrant la moyenne des retards par jours.		
 Grâce a cette visualisation, nous avons pus observer que les jours n'était pas liés entre eux et qu'il y avait parfois de grandes différences entre les jours		
 <img src="https://i.imgur.com/NxVjQKU.png"/>		
@@ -54,6 +55,7 @@ Suite à ces nouvelles, nous avons voulu savoir si le jour de la semaine pouvait
 Nous avons donc fait un plot qui représente la distribution.		
 <img src="https://i.imgur.com/wIYTQIN.png" height="450px" width="600" />
 
+On peut notamment observer que certains jours on plus de retards que d'autres et que certains jour on en moyenne plus de vol.
 
 04/01/2018
 Fast Multidimensional Filtering for Coordinated Views
