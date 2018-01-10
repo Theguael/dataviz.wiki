@@ -43,6 +43,17 @@ Les données étant très proches et les une sur les autres, nous avons choisi d
 De plus, il serait intéressant d'afficher une tendance globale des retards pour chaque companies afin de voir si la période de temps choisie est suffisante ou si elle est trop courte pour en extraire des connaissances.
 Actuellement la période temporelle choisie par défaut est celle couverte par le dataset (année 2008). Il serait intéressant que l'utilisateur de la visualisation puisse lui même choisir la période temporelle à visualiser à l'aide d'un slider.
 
+02/01/2018
+Soucieux d'en apprendre plus sur les données, nous avons mis en places quelques visualisations basique afin d'en observer des tendances. La première visualisation fut un bar chart montrant la moyenne totale des retard pour toutes compagnies aérienne. La seconde visualisation que nous avons mis en place est un line chart montrant la moyenne des retards par jours.
+Grâce a cette visualisation, nous avons pus observer que les jours n'était pas liés entre eux et qu'il y avait parfois de grandes différences entre les jours
+<img src="https://imgur.com/a/53v5I"/>
+Sur ce plot, la couleur représente la densité du traffic.
+<img src="https://imgur.com/a/uoyum"/>
+
+Suite à ces nouvelles, nous avons voulu savoir si le jour de la semaine pouvait avoir un impact sur le retard des avions.
+Nous avons donc fait un plot qui représente la distribution.
+<img src="https://imgur.com/a/Im7RM" />
+
 04/01/2018
 Fast Multidimensional Filtering for Coordinated Views
 Nous avons pris l'exemple  https://alexmacy.github.io/crossfilter/ qui utilise une bibliothèque de JavaScrpit appelé crossfilter pour faire une exploration de notre basse de donnes.  
