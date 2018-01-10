@@ -46,9 +46,9 @@ Actuellement la période temporelle choisie par défaut est celle couverte par l
 02/01/2018		
 Soucieux d'en apprendre plus sur les données, nous avons mis en places quelques visualisations basique afin d'en observer des tendances. La première visualisation fut un bar chart montrant la moyenne totale des retard pour toutes compagnies aérienne. La seconde visualisation que nous avons mis en place est un line chart montrant la moyenne des retards par jours.		
 Grâce a cette visualisation, nous avons pus observer que les jours n'était pas liés entre eux et qu'il y avait parfois de grandes différences entre les jours		
-<img src="https://imgur.com/a/53v5I"/>		
+<img src="https://i.imgur.com/NxVjQKU.png"/>		
 Sur ce plot, la couleur représente la densité du traffic.		
-<img src="https://imgur.com/a/uoyum"/>		
+<img src="https://i.imgur.com/r20KCsl.png"/>		
 		
 Suite à ces nouvelles, nous avons voulu savoir si le jour de la semaine pouvait avoir un impact sur le retard des avions.		
 Nous avons donc fait un plot qui représente la distribution.		
