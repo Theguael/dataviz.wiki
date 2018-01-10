@@ -96,11 +96,19 @@ Le second graphique est un pie chart montrant les raisons moyennes des retards (
 
 Ajout des animations sur le bubble chart. Des animations basiques ont été ajoutées su rle pie chart, mais il figure encore quelques bugs.
 
+Notre jeu de données étant très lourd (200+Mo), nous avons décidé l'alléger afin d'améliorer les performances de nos charts. Puisque les données sont triées dans le CSV, le but est de ne pas perdre de données sur un temps trop important. Ainsi nous ne pourrons pas simplement supprimer une moitié du dataset, mais nous devrons de manière uniforme dans tout le document.
+
 09/01/2018
 
 
 Comment afficher correctement les cerles du Bubble chart de manière à ce que l'on voit rapidement quelles companies ont le plus de retard et la différences de retard entre elles sans avoir besoin de passer la souris dessus pour voir les valeurs. Jusqu'à présent les cerces avaient un rayon équivalent au retard moyen de la companie qu'ils représentaient. Mais le problème est qu'il est difficile de quantifier la différence entre deux cercles car l'aire d'un cercle n'est pas linérairement proportionnelle à son rayon. Un cercle de rayon R n'aura pas une aire deux fois plus petite qu'un cercle de rayon 2R.
-Nous cherchons donc un moyen de contourner ce problème.
+
+De plus, les cercles ne devraient pas pouvoir avoir une taille trop petite ni trop grande afin de rester visible et de ne pas cacher les autres disques. Afin de régler en partie le problème, nous avons mis en place un système de Zoom sur le chart. De cette manière l'utilisateur peut affiner la visualisation là où elle peut manquer de clarter.
+
+Nous cherchons donc un moyen de contourner ces problèmes de tailel de disques afin que la visualisation est un intérêt.
+
+Nous avons plusieurs piste de solution. L'une d'entre elles est de borner la taille minimum et maximum des cercles. Même la companie ayant le plus petit taux de retard sera donc visible. Pour que le chart reste interprétable, il faut donc rescale toutes les valeurs des retards des companies pour que les valeurs gardent un écart significatifs entre elles. Bien que pratique, cette solution ne permet pas de résoudre le problème d'aire des cercles.
+
 
 
 Réunion d'équipe.
