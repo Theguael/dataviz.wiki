@@ -52,7 +52,7 @@ Sur ce plot, la couleur représente la densité du traffic.
 
 Suite à ces nouvelles, nous avons voulu savoir si le jour de la semaine pouvait avoir un impact sur le retard des avions.
 Nous avons donc fait un plot qui représente la distribution.
-<img src="https://imgur.com/a/Im7RM" />
+[Imgur](https://i.imgur.com/wIYTQIN.png)
 
 04/01/2018
 Fast Multidimensional Filtering for Coordinated Views
